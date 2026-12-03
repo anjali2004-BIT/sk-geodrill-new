@@ -1,3 +1,5 @@
+import { useState, useEffect, useRef } from 'react';
+import heroVideo from '../assets/main-banner.mp4';
 import heroRigImg from '../assets/hero-rig.jpg';
 import './Hero.css';
 
@@ -44,6 +46,60 @@ const FEATURES = [
 ];
 
 export default function Hero() {
+  const [activeSlide, setActiveSlide] = useState(0);
+  const [animKey, setAnimKey] = useState(0);
+  const [isVisible, setIsVisible] = useState(true);
+  const videoRef = useRef(null);
+  const heroRef = useRef(null);
+  const hasLeftViewport = useRef(false);
+
+  useEffect(() => {
+    const node = heroRef.current;
+    if (!node || typeof IntersectionObserver === 'undefined') {
+      return undefined;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          if (hasLeftViewport.current) {
+            hasLeftViewport.current = false;
+            setAnimKey((prev) => prev + 1);
+          }
+          setIsVisible(true);
+        } else {
+          hasLeftViewport.current = true;
+          setIsVisible(false);
+        }
+      },
+      { threshold: 0.15 }
+    );
+
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (activeSlide === 0 && videoRef.current) {
+      videoRef.current.currentTime = 0;
+      videoRef.current.play().catch(() => {});
+      return undefined;
+    }
+
+    if (activeSlide === 1) {
+      const timer = setTimeout(() => {
+        setActiveSlide(0);
+      }, 5000);
+      return () => clearTimeout(timer);
+    }
+
+    return undefined;
+  }, [activeSlide]);
+
+  const handleVideoEnded = () => {
+    setActiveSlide(1);
+  };
+
   const handleScrollTo = (e, targetId) => {
     e.preventDefault();
     const target = document.querySelector(targetId);
@@ -53,25 +109,72 @@ export default function Hero() {
   };
 
   return (
-    <section id="hero" className="hero">
-      <div
-        className="hero__bg"
-        style={{ backgroundImage: `url(${heroRigImg})` }}
-        aria-hidden="true"
-      />
+    <section id="hero" ref={heroRef} className="hero">
+      <div className="hero__media" aria-hidden="true">
+        {/* Slide 1: Main Banner Video */}
+        <video
+          ref={videoRef}
+          className={`hero__video hero__slide ${
+            activeSlide === 0 ? 'is-active' : ''
+          }`}
+          autoPlay
+          muted
+          playsInline
+          preload="metadata"
+          poster={heroRigImg}
+          onEnded={handleVideoEnded}
+        >
+          <source src={heroVideo} type="video/mp4" />
+        </video>
+
+        {/* Slide 2: Existing Hero Rig Image */}
+        <div
+          className={`hero__bg hero__slide ${
+            activeSlide === 1 ? 'is-active' : ''
+          }`}
+          style={{ backgroundImage: `url(${heroRigImg})` }}
+        />
+      </div>
       <div className="hero__overlay" aria-hidden="true" />
 
       <div className="hero__container">
-        <div className="hero__content">
+        {isVisible && (
+          <div key={animKey} className="hero__content">
           <div className="hero__eyebrow">
             <span className="hero__eyebrow-bar" aria-hidden="true" />
             <span>PRECISION &bull; SAFETY &bull; RELIABILITY</span>
             <span className="hero__eyebrow-bar" aria-hidden="true" />
           </div>
 
-          <h1 className="hero__title">
-            EXPERT BOREHOLE &amp;{' '}
-            <span className="hero__title-accent">MINING DRILLING SERVICES</span>
+          <h1
+            className="hero__title"
+            aria-label="EXPERT BOREHOLE & MINING DRILLING SERVICES"
+          >
+            {[
+              { text: 'EXPERT BOREHOLE &', accent: false, offset: 0 },
+              { text: 'MINING DRILLING', accent: true, offset: 17 },
+              { text: 'SERVICES', accent: false, offset: 32 },
+            ].map((line) => (
+              <span
+                key={line.text}
+                className={`hero__title-line ${
+                  line.accent ? 'hero__title-accent' : ''
+                }`}
+                aria-hidden="true"
+              >
+                {line.text.split('').map((char, idx) => (
+                  <span
+                    key={`${line.text}-${idx}`}
+                    className="hero__char"
+                    style={{
+                      animationDelay: `${0.35 + (line.offset + idx) * 0.045}s`,
+                    }}
+                  >
+                    {char === ' ' ? '\u00A0' : char}
+                  </span>
+                ))}
+              </span>
+            ))}
           </h1>
 
           <p className="hero__description">
@@ -109,6 +212,7 @@ export default function Hero() {
             </a>
           </div>
         </div>
+        )}
       </div>
 
       <div className="hero__feature-bar">

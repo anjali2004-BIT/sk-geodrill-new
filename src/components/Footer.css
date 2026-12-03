@@ -1,7 +1,7 @@
 .site-footer {
-  background-color: var(--navy-deep);
-  color: var(--slate);
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: var(--off-white);
+  color: #334155;
+  border-top: 5px solid var(--yellow);
   padding: 68px 24px 28px;
 }
 
@@ -41,11 +41,11 @@
   font-size: 1.2rem;
   font-weight: 800;
   letter-spacing: 0.06em;
-  color: var(--white);
+  color: var(--navy);
 }
 
 .site-footer__brand-sk {
-  color: var(--yellow);
+  color: var(--steel);
 }
 
 .site-footer__intro {
@@ -68,9 +68,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  color: var(--white);
+  background-color: var(--white);
+  border: 1px solid #cbd5e1;
+  color: var(--navy);
   transition: background-color var(--transition), color var(--transition),
     border-color var(--transition), transform var(--transition);
 }
@@ -94,7 +94,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--white);
+  color: var(--navy);
   margin-bottom: 18px;
 }
 
@@ -108,13 +108,13 @@
 
 .site-footer__link {
   font-size: 0.92rem;
-  color: var(--slate);
+  color: #475569;
   transition: color var(--transition);
 }
 
 .site-footer__link:hover,
 .site-footer__link:focus-visible {
-  color: var(--yellow);
+  color: var(--steel);
 }
 
 .site-footer__contact-list li {
@@ -144,7 +144,7 @@
 }
 
 .site-footer__bottom strong {
-  color: var(--white);
+  color: var(--navy);
 }
 
 @media (max-width: 1024px) {
