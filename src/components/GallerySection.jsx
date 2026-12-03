@@ -1,33 +1,33 @@
+import aboutMiningImg from '../assets/about-mining.jpg';
+
 const GALLERY_ITEMS = [
   {
-    caption: 'Surface Exploration Rig Setup',
-    image:
-      'https://images.unsplash.com/photo-1578319439584-104c94d37305?auto=format&fit=crop&w=900&q=80',
-  },
-  {
     caption: 'Open-Pit Mining Operations',
-    image:
-      'https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?auto=format&fit=crop&w=900&q=80',
+    image: aboutMiningImg,
   },
   {
-    caption: 'Geotechnical Field Investigation',
-    image:
-      'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80',
-  },
-  {
-    caption: 'Heavy Drilling Equipment',
+    caption: 'Heavy Mining Haulage Fleet',
     image:
       'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80',
   },
   {
-    caption: 'Infrastructure Site Preparation',
+    caption: 'Mining Site Excavation',
+    image:
+      'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    caption: 'Infrastructure & Site Preparation',
     image:
       'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80',
   },
   {
-    caption: 'Industrial Engineering & Support',
+    caption: 'Mineral Processing & Material Handling',
     image:
-      'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    caption: 'South African Mining Landscape',
+    image: aboutMiningImg,
   },
 ];
 
@@ -40,10 +40,10 @@ export default function GallerySection() {
             <span className="section__eyebrow-bar" aria-hidden="true" />
             <span>Project Gallery</span>
           </div>
-          <h2 className="section__title">Field Operations &amp; Equipment</h2>
+          <h2 className="section__title">Mining Operations &amp; Fleet</h2>
           <p className="section__subtitle">
-            A visual overview of drilling environments, industrial machinery,
-            and field operations.
+            A visual overview of open-pit mining environments, heavy
+            machinery, and field operations.
           </p>
         </div>
 

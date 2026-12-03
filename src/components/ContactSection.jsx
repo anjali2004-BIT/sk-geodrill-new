@@ -16,57 +16,68 @@ export default function ContactSection() {
           <div>
             <div className="section__eyebrow">
               <span className="section__eyebrow-bar" aria-hidden="true" />
-              <span>Contact Us</span>
+              <span>CONTACT US</span>
             </div>
             <h2 className="section__title">
-              Ready to Mobilize for Your Next Drilling Project
+              Ready to Mobilize for Your Next{' '}
+              <span className="contact-title-highlight">Mining Project</span>
             </h2>
             <p className="section__subtitle">
-              Share your project scope, site location, and drilling
+              Share your project scope, site location, and operational
               requirements. Our team will respond with a tailored technical
               and commercial proposal.
             </p>
 
             <div className="contact__info-list">
               <div className="contact__info-item">
+                <span className="contact-info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <path d="M2 18h20v2H2z" />
+                    <path d="M4 18v-4a8 8 0 0116 0v4" />
+                    <path d="M12 6V4" />
+                  </svg>
+                </span>
                 <div>
-                  <div className="contact__info-label">Operations</div>
+                  <div className="contact__info-label">OPERATIONS</div>
                   <div className="contact__info-value">
-                    South Africa — Mining, Exploration &amp; Infrastructure
+                    South Africa — Open-Pit Mining &amp; Support Services
                   </div>
                 </div>
               </div>
               <div className="contact__info-item">
+                <span className="contact-info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M3 7l9 6 9-6" />
+                  </svg>
+                </span>
                 <div>
-                  <div className="contact__info-label">Email</div>
+                  <div className="contact__info-label">EMAIL</div>
                   <div className="contact__info-value">
                     info@skgeodrill.co.za
                   </div>
                 </div>
               </div>
               <div className="contact__info-item">
+                <span className="contact-info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 3" />
+                  </svg>
+                </span>
                 <div>
-                  <div className="contact__info-label">Business Hours</div>
+                  <div className="contact__info-label">BUSINESS HOURS</div>
                   <div className="contact__info-value">
                     Monday – Friday: 07:30 – 17:00 SAST
                   </div>
                 </div>
               </div>
             </div>
-
-            <div className="about__media" style={{ marginTop: '24px' }}>
-              <img
-                src="https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?auto=format&fit=crop&w=900&q=80"
-                alt="SK GeoDrill active mining and borehole drilling site"
-                className="media-card__img"
-                style={{ height: '190px', borderRadius: '6px' }}
-                loading="lazy"
-              />
-            </div>
           </div>
 
           <form className="contact__form" onSubmit={handleSubmit}>
             <h3 className="contact__form-title">Request a Quote</h3>
+            <span className="contact-form-bar" aria-hidden="true" />
             <p className="contact__form-sub">
               Complete the form below and our operations team will get in touch.
             </p>
@@ -115,26 +126,26 @@ export default function ContactSection() {
               </div>
               <div className="form__group">
                 <label className="form__label" htmlFor="service">
-                  Drilling Service
+                  Mining Service
                 </label>
                 <select id="service" name="service" className="form__select">
-                  <option value="Diamond Core Drilling">
-                    Diamond Core Drilling
+                  <option value="Open-Pit Mining Operations">
+                    Open-Pit Mining Operations
                   </option>
-                  <option value="Reverse Circulation Drilling">
-                    Reverse Circulation Drilling
+                  <option value="Mineral Exploration">
+                    Mineral Exploration
                   </option>
-                  <option value="Geotechnical Drilling">
-                    Geotechnical Drilling
+                  <option value="Mineral Extraction">
+                    Mineral Extraction
                   </option>
-                  <option value="Blast Hole Drilling">
-                    Blast Hole Drilling
+                  <option value="Mineral Processing">
+                    Mineral Processing
                   </option>
-                  <option value="Water Borehole & Dewatering">
-                    Water Borehole &amp; Dewatering
+                  <option value="Heavy Machinery Support">
+                    Heavy Machinery Support
                   </option>
-                  <option value="Other / General Inquiry">
-                    Other / General Inquiry
+                  <option value="Mining Support Services">
+                    Mining Support Services
                   </option>
                 </select>
               </div>
@@ -148,7 +159,7 @@ export default function ContactSection() {
                 id="message"
                 name="message"
                 className="form__textarea"
-                placeholder="Tell us about your site location, target depth, and timeline..."
+                placeholder="Tell us about your site location, operational scope, and timeline..."
                 required
               />
             </div>

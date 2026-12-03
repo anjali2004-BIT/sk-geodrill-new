@@ -1,7 +1,7 @@
 export default function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/27000000000?text=Hello%20SK%20GeoDrill%2C%20I%20would%20like%20to%20enquire%20about%20borehole%20or%20mining%20drilling%20services."
+      href="https://wa.me/27000000000?text=Hello%20SK%20GeoDrill%2C%20I%20would%20like%20to%20enquire%20about%20mining%20operations%20and%20support%20services."
       target="_blank"
       rel="noopener noreferrer"
       className="whatsapp-fab"

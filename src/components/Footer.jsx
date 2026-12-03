@@ -12,12 +12,12 @@ const QUICK_LINKS = [
 ];
 
 const SERVICE_LINKS = [
-  { label: 'Diamond Core Drilling', href: '#services' },
-  { label: 'Reverse Circulation (RC)', href: '#services' },
-  { label: 'Geotechnical Drilling', href: '#services' },
-  { label: 'Blast Hole Drilling', href: '#services' },
-  { label: 'Water Borehole & Dewatering', href: '#services' },
-  { label: 'Directional & Deep Hole', href: '#services' },
+  { label: 'Open-Pit Mining Operations', href: '#services' },
+  { label: 'Mineral Exploration', href: '#services' },
+  { label: 'Mineral Extraction', href: '#services' },
+  { label: 'Mineral Processing', href: '#services' },
+  { label: 'Heavy Machinery Support', href: '#services' },
+  { label: 'Mining Support Services', href: '#services' },
 ];
 
 export default function Footer() {
@@ -60,9 +60,8 @@ export default function Footer() {
             </a>
 
             <p className="site-footer__intro">
-              Delivering precision drilling, exploration, and geotechnical
-              solutions for mining and infrastructure projects across South
-              Africa.
+              Delivering open-pit mining, mineral extraction, and heavy
+              machinery support solutions across South Africa.
             </p>
 
             <div className="site-footer__socials" aria-label="Social Media">
@@ -165,7 +164,17 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} <strong>SK GeoDrill</strong>. All
             rights reserved.
           </p>
-          <p>Precision Drilling Solutions Across South Africa</p>
+          <p>
+            Tech &amp; Digital Partner:{' '}
+            <a
+              href="https://wegeni.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="site-footer__link"
+            >
+              <strong>WeGeni</strong>
+            </a>
+          </p>
         </div>
       </div>
     </footer>

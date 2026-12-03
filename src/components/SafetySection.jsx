@@ -1,8 +1,8 @@
 const SAFETY_PRACTICES = [
   'Pre-shift risk assessments, toolbox talks, and site-specific hazard identification.',
-  'Full personal protective equipment (PPE) compliance and rig-guarding standards.',
+  'Full personal protective equipment (PPE) compliance and heavy-machinery safety standards.',
   'Routine equipment inspections, lockout/tagout procedures, and emergency readiness.',
-  'Environmental stewardship including fluid containment and site rehabilitation.',
+  'Environmental stewardship including dust suppression and progressive site rehabilitation.',
 ];
 
 export default function SafetySection() {
@@ -19,7 +19,7 @@ export default function SafetySection() {
               Zero Compromise on Workplace &amp; Environmental Safety
             </h2>
             <p className="section__subtitle">
-              Every drilling operation is governed by structured health, safety,
+              Every mining operation is governed by structured health, safety,
               and environmental protocols designed to protect our crews, clients,
               and surrounding communities.
             </p>
@@ -45,21 +45,21 @@ export default function SafetySection() {
           <div className="safety__panel" style={{ padding: 0, overflow: 'hidden' }}>
             <img
               src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80"
-              alt="Drilling crew wearing safety helmets, high-visibility vests, and PPE on site"
+              alt="Mining crew wearing safety helmets, high-visibility vests, and PPE on site"
               className="media-card__img"
               style={{ height: '240px' }}
               loading="lazy"
             />
             <div style={{ padding: '32px 30px' }}>
               <h3 className="safety__panel-title">
-                Safety-Driven Field Culture
+                Safety-Driven Mining Culture
               </h3>
               <p className="safety__panel-text">
                 We empower every operator and site supervisor with the authority
                 to pause work if conditions are unsafe. Continuous training,
                 transparent incident reporting, and alignment with South African
-                mining and construction safety frameworks ensure disciplined
-                execution on every shift.
+                mining safety frameworks ensure disciplined execution on every
+                shift.
               </p>
             </div>
           </div>
