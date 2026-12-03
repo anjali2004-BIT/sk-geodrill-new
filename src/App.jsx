@@ -9,7 +9,7 @@ import IndustriesSection from './components/IndustriesSection';
 import CapabilitiesSection from './components/CapabilitiesSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
-import WhatsAppButton from './components/WhatsAppButton';
+import WhatsAppButton from './components/WhatsAppButton'; 
 
 function App() {
   return (
