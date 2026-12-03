@@ -31,7 +31,7 @@ const REASONS = [
 
 export default function WhyChooseUsSection() {
   return (
-    <section id="why-us" className="section section--dark">
+    <section id="why-us" className="section section--yellow-tint">
       <div className="section__container">
         <div className="section__header section__header--center">
           <div className="section__eyebrow">
@@ -49,7 +49,7 @@ export default function WhyChooseUsSection() {
 
         <div className="grid grid--4">
           {REASONS.map((reason) => (
-            <article key={reason.title} className="media-card">
+            <article key={reason.title} className="media-card media-card--light media-card--yellow-top">
               <img
                 src={reason.image}
                 alt={reason.title}

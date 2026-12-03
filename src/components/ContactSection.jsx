@@ -10,7 +10,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="section section--dark">
+    <section id="contact" className="section section--light section--yellow-accent">
       <div id="quote" className="section__container">
         <div className="contact__grid">
           <div>
