@@ -1884,6 +1884,8 @@
 .cap-card {
   display: grid;
   grid-template-columns: 180px 1fr;
+  align-items: stretch;
+  height: 100%;
   background-color: rgba(11, 31, 58, 0.72);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 10px;
@@ -1898,7 +1900,7 @@
 
 .cap-card__media {
   position: relative;
-  min-height: 155px;
+  height: 100%;
 }
 
 .cap-card__img {
@@ -2575,4 +2577,274 @@
   .project-scopes__stat-label {
     font-size: 0.8rem;
   }
+}
+
+
+/* Remove yellow background highlight from section heading spans */
+.services-showcase__title-ribbon,
+.process-showcase__title-highlight,
+.cap-title-highlight,
+.contact-title-highlight,
+.about-showcase__title-highlight {
+  background: transparent;
+  background-color: transparent;
+  box-shadow: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+
+/* Reduce extra vertical white space between About and Services sections */
+.about-showcase {
+  padding-bottom: 36px;
+}
+
+.services-showcase {
+  padding-top: 36px;
+}
+
+
+/* Remove yellow background color from Who We Are and Our Services pills */
+.about-showcase__pill,
+.services-showcase__pill {
+  background: transparent;
+  background-color: transparent;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+
+/* Remove white card background/border from Contact info items */
+.contact__info-item,
+.section--yellow-accent .contact__info-item {
+  background: transparent;
+  background-color: transparent;
+  border: none;
+  border-left: none;
+  box-shadow: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+
+/* Remove dual navy/yellow underline */
+.services-showcase__underline {
+  display: none;
+}
+
+
+/* Change "Every Mining Phase" highlight text color to white */
+.cap-title-highlight {
+  color: #FFFFFF;
+}
+
+
+/* =========================================================
+   GLOBAL RESPONSIVE HARDENING (TABLET & MOBILE ONLY)
+   Desktop (> 1024px) remains completely unchanged.
+   ========================================================= */
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .grid--3,
+  .grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .contact__grid > div,
+  .contact__form {
+    height: auto;
+  }
+}
+
+/* Mobile (320px - 767px) */
+@media (max-width: 767px) {
+  .section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .section__container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .grid--2,
+  .grid--3,
+  .grid--4 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .contact__form {
+    padding: 24px 18px;
+  }
+
+  .coverage-section__container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* Small Mobile (<= 375px, e.g. 320px) */
+@media (max-width: 375px) {
+  .coverage-provinces,
+  .project-scopes__stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================================================
+   COVERAGE SECTION – PREMIUM CARD & PANEL POLISH
+   ========================================================= */
+.coverage-provinces {
+  gap: 16px;
+}
+
+.coverage-province-card {
+  min-height: 80px;
+  padding: 16px 18px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F9FAFB 100%);
+  border: 1px solid rgba(16, 38, 61, 0.14);
+  border-radius: 10px;
+  color: #10263D;
+  font-size: 0.96rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  box-shadow: 0 4px 14px rgba(16, 38, 61, 0.06);
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.coverage-province-card__pin {
+  color: #10263D;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.coverage-province-card__divider {
+  background-color: rgba(16, 38, 61, 0.16);
+  transition: background-color 0.25s ease;
+}
+
+.coverage-province-card:hover {
+  border-color: #F7941D;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(16, 38, 61, 0.1);
+}
+
+.coverage-province-card:hover .coverage-province-card__pin {
+  color: #F7941D;
+}
+
+.coverage-province-card.is-active {
+  background: linear-gradient(145deg, #10263D 0%, #173452 100%);
+  border-color: #F7941D;
+  color: #FFFFFF;
+  box-shadow: 0 12px 26px rgba(16, 38, 61, 0.22);
+}
+
+.coverage-province-card.is-active .coverage-province-card__pin {
+  color: #F7941D;
+}
+
+.coverage-province-card.is-active .coverage-province-card__divider {
+  background-color: rgba(247, 148, 29, 0.5);
+}
+
+.coverage-panel {
+  background: linear-gradient(145deg, #10263D 0%, #173452 100%);
+  border: 1px solid rgba(247, 148, 29, 0.25);
+  border-radius: 12px;
+  box-shadow: 0 14px 32px rgba(16, 38, 61, 0.2);
+}
+
+.coverage-panel__label,
+.coverage-panel__pin {
+  color: #F7941D;
+}
+
+.coverage-panel__line {
+  background-color: #F7941D;
+}
+
+
+/* Enforce exact equal card dimensions in 3x3 grid */
+.coverage-provinces {
+  grid-auto-rows: 1fr;
+}
+
+.coverage-province-card {
+  width: 100%;
+  height: 80px;
+  min-height: 80px;
+}
+
+.coverage-province-card__name {
+  line-height: 1.25;
+}
+
+
+/* Remove extra vertical space between Statistics Bar and OUR DRILLING PROCESS */
+.project-scopes {
+  padding-bottom: 24px;
+}
+
+.process-showcase {
+  padding-top: 24px;
+}
+
+
+/* Remove extra vertical space between OUR DRILLING PROCESS and INDUSTRIES WE SERVE */
+.process-showcase {
+  padding-bottom: 24px;
+}
+
+.industries-showcase {
+  padding-top: 24px;
+}
+
+
+/* Remove extra vertical space between Services cards and Statistics Bar */
+.services-showcase {
+  padding-bottom: 24px;
+}
+
+.project-scopes {
+  padding-top: 24px;
+}
+
+
+/* Remove extra vertical space between OUR DRILLING PROCESS and INDUSTRIES WE SERVE */
+.process-showcase {
+  padding-bottom: 24px;
+}
+
+.industries-showcase {
+  padding-top: 24px;
+}
+
+
+/* Remove extra vertical space between Services cards and Statistics Bar */
+.services-showcase {
+  padding-bottom: 24px;
+}
+
+.project-scopes {
+  padding-top: 24px;
 }

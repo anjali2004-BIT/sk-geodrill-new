@@ -48,7 +48,7 @@ export default function Footer() {
 
             <p className="site-footer__intro">
               Delivering open-pit mining, mineral extraction, and heavy
-              machinery support solutions across South Africa.
+              machinery support solutions across West Africa.
             </p>
 
             <div className="site-footer__socials" aria-label="Social Media">
@@ -133,7 +133,7 @@ export default function Footer() {
                   </svg>
                   Region
                 </span>
-                <span>South Africa</span>
+                <span>West Africa</span>
               </li>
               <li>
                 <span className="site-footer__contact-label">

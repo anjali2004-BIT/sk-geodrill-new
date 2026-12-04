@@ -212,13 +212,16 @@
   color: var(--white);
   border: 1.5px solid rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(6px);
+  transition: background-color 300ms ease-in-out, color 300ms ease-in-out, border-color 300ms ease-in-out, box-shadow 300ms ease-in-out, transform 300ms ease-in-out;
 }
 
 .hero__btn--secondary:hover,
-.hero__btn--secondary:focus-visible {
-  background-color: var(--white);
-  color: var(--navy);
-  border-color: var(--white);
+.hero__btn--secondary:focus-visible,
+.hero__btn--secondary:active {
+  background-color: #FFC928;
+  color: #0B1F33;
+  border-color: #FFC928;
+  box-shadow: 0 8px 24px rgba(255, 201, 40, 0.45);
   transform: translateY(-2px);
 }
 

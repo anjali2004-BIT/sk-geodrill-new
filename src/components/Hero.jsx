@@ -36,7 +36,7 @@ const FEATURES = [
     ),
   },
   {
-    label: 'Serving South Africa',
+    label: 'Serving West Africa',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
         <path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z" />
@@ -147,10 +147,10 @@ export default function Hero() {
 
             <h1
               className="hero__title"
-              aria-label="POWERING SOUTH AFRICAN MINING OPERATIONS EXCELLENCE"
+              aria-label="POWERING West African MINING OPERATIONS EXCELLENCE"
             >
               {[
-                { text: 'POWERING SOUTH AFRICAN', accent: false, offset: 0 },
+                { text: 'POWERING West African', accent: false, offset: 0 },
                 { text: 'MINING OPERATIONS', accent: true, offset: 22 },
                 { text: 'EXCELLENCE', accent: false, offset: 39 },
               ].map((line) => (
@@ -178,7 +178,7 @@ export default function Hero() {
 
             <p className="hero__description">
               Delivering reliable open-pit mining, mineral extraction, and heavy
-              machinery support services across South Africa.
+              machinery support services across West Africa.
             </p>
 
             <div className="hero__actions">

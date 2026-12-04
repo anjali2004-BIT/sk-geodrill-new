@@ -57,9 +57,10 @@ export default function AboutSection() {
       <div className="section__container">
         <div className="about-showcase__grid">
           <div className="about-showcase__content">
-            <div className="about-showcase__eyebrow-row">
-              <span className="about-showcase__pill">Who We Are</span>
-              <span className="about-showcase__eyebrow-line" aria-hidden="true" />
+            <div className="services-showcase__eyebrow">
+              <span className="services-showcase__line" aria-hidden="true" />
+              <span>WHO WE ARE</span>
+              <span className="services-showcase__line" aria-hidden="true" />
             </div>
 
             <h2 className="about-showcase__title">
@@ -71,14 +72,14 @@ export default function AboutSection() {
 
             <div className="about-showcase__text-block">
               <p className="about-showcase__lead">
-                SK Geodrill is a South African mining operations and support
+                SK Geodrill is a West African mining operations and support
                 services company delivering dependable field execution across
                 open-pit and mineral extraction sites.
               </p>
               <p className="about-showcase__body">
                 We focus on safe, disciplined mining site operations, heavy
                 machinery support, mineral handling, and reliable project
-                delivery tailored to South Africa&apos;s mining industry.
+                delivery tailored to West Africa&apos;s mining industry.
               </p>
             </div>
 
@@ -115,7 +116,7 @@ export default function AboutSection() {
             <div className="about-showcase__photo-main">
               <img
                 src={aboutMiningImg}
-                alt="South African open-pit mining operations with haul trucks and excavator"
+                alt="West African open-pit mining operations with haul trucks and excavator"
                 loading="lazy"
               />
             </div>
@@ -123,7 +124,7 @@ export default function AboutSection() {
               <div className="about-showcase__photo-sub">
                 <img
                   src={miningHaulImg}
-                  alt="Yellow mining haul truck on a South African open-pit haul road"
+                  alt="Yellow mining haul truck on a West African open-pit haul road"
                   loading="lazy"
                 />
               </div>

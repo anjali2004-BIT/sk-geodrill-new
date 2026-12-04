@@ -119,11 +119,6 @@ export default function DrillingProcessSection() {
             </span>{' '}
             Execution
           </h2>
-          <p className="services-showcase__subtitle">
-            A structured approach to drilling projects, from initial site
-            assessment and equipment mobilisation to drilling operations and
-            project completion.
-          </p>
         </div>
 
         <div className="grid grid--4">

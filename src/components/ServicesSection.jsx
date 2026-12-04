@@ -9,7 +9,7 @@ const SERVICES = [
   {
     title: 'Open-Pit Mining Operations',
     description:
-      'Structured open-pit excavation, bench development, and bulk earthmoving tailored to South African mining sites.',
+      'Structured open-pit excavation, bench development, and bulk earthmoving tailored to West African mining sites.',
     image: aboutMiningImg,
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -97,11 +97,10 @@ export default function ServicesSection() {
     <section id="services" className="section services-showcase">
       <div className="section__container">
         <div className="services-showcase__header">
-          <div className="services-showcase__pill">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
-              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
-            </svg>
-            <span>Our Services</span>
+          <div className="services-showcase__eyebrow">
+            <span className="services-showcase__line" aria-hidden="true" />
+            <span>OUR SERVICES</span>
+            <span className="services-showcase__line" aria-hidden="true" />
           </div>
           <h2 className="services-showcase__title">
             Comprehensive{' '}
@@ -109,10 +108,6 @@ export default function ServicesSection() {
               Mining Solutions
             </span>
           </h2>
-          <p className="services-showcase__subtitle">
-            End-to-end support for mining operations, from exploration to
-            ongoing site management.
-          </p>
           <span className="services-showcase__underline services-showcase__underline--dual" aria-hidden="true" />
         </div>
 

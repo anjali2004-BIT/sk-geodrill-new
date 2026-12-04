@@ -26,7 +26,7 @@ const GALLERY_ITEMS = [
       'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=900&q=80',
   },
   {
-    caption: 'South African Mining Landscape',
+    caption: 'West African Mining Landscape',
     image: aboutMiningImg,
   },
 ];

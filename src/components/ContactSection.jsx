@@ -14,19 +14,15 @@ export default function ContactSection() {
       <div id="quote" className="section__container">
         <div className="contact__grid">
           <div>
-            <div className="section__eyebrow">
-              <span className="section__eyebrow-bar" aria-hidden="true" />
+            <div className="services-showcase__eyebrow">
+              <span className="services-showcase__line" aria-hidden="true" />
               <span>CONTACT US</span>
+              <span className="services-showcase__line" aria-hidden="true" />
             </div>
             <h2 className="section__title">
               Ready to Mobilize for Your Next{' '}
               <span className="contact-title-highlight">Mining Project</span>
             </h2>
-            <p className="section__subtitle">
-              Share your project scope, site location, and operational
-              requirements. Our team will respond with a tailored technical
-              and commercial proposal.
-            </p>
 
             <div className="contact__info-list">
               <div className="contact__info-item">
@@ -40,7 +36,7 @@ export default function ContactSection() {
                 <div>
                   <div className="contact__info-label">OPERATIONS</div>
                   <div className="contact__info-value">
-                    South Africa — Open-Pit Mining &amp; Support Services
+                    West Africa — Open-Pit Mining &amp; Support Services
                   </div>
                 </div>
               </div>
@@ -178,7 +174,7 @@ export default function ContactSection() {
             </div>
 
             <button type="submit" className="form__submit">
-              Submit Quote Request
+              Submit
             </button>
 
             {submitted && (

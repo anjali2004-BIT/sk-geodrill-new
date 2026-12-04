@@ -124,7 +124,7 @@ export default function EquipmentSection() {
           <p className="equipment-overview__description">
             Explore our drilling equipment capabilities and flexible fleet
             resources, supporting borehole drilling, underground operations and
-            mineral exploration projects across South Africa.
+            mineral exploration projects across West Africa.
           </p>
         </div>
 
@@ -150,7 +150,7 @@ export default function EquipmentSection() {
             </span>
           </div>
           <div className="equipment-stats__item">
-            <span className="equipment-stats__value">SOUTH AFRICA</span>
+            <span className="equipment-stats__value">West Africa</span>
             <span className="equipment-stats__label">Operating Market</span>
           </div>
         </div>
@@ -238,7 +238,7 @@ export default function EquipmentSection() {
               >
                 <img
                   src={aboutMiningImg}
-                  alt="South African open-pit mining machinery video preview"
+                  alt="West African open-pit mining machinery video preview"
                 />
                 <span className="video-showcase__play-btn" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="currentColor">

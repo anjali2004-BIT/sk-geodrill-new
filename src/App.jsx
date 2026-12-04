@@ -20,10 +20,10 @@ function App() {
         <Hero />
         <AboutSection />
         <ServicesSection />
+        <ProjectScopesSection />
         <DrillingProcessSection />
         <IndustriesSection />
         <CapabilitiesSection />
-        <ProjectScopesSection />
         <CoverageSection />
         <ContactSection />
       </main>

@@ -17,7 +17,7 @@ const REASONS = [
   {
     title: 'Experienced Mining Crews',
     description:
-      'Skilled operators and supervisors trained for complex South African mining conditions.',
+      'Skilled operators and supervisors trained for complex West African mining conditions.',
     image:
       'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80',
   },

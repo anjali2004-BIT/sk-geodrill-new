@@ -104,13 +104,9 @@ export default function IndustriesSection() {
           <h2 className="process-showcase__title">
             Supporting Key Sectors Across{' '}
             <span className="process-showcase__title-highlight">
-              South Africa
+              West Africa
             </span>
           </h2>
-          <p className="services-showcase__subtitle">
-            Our drilling and borehole capabilities are structured to meet the
-            technical and regulatory demands of multiple industrial sectors.
-          </p>
         </div>
 
         <div className="grid grid--4">

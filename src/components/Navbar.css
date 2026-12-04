@@ -118,7 +118,9 @@
   justify-content: center;
   padding: 11px 22px;
   background-color: var(--yellow);
-  color: var(--navy);
+  color: #0B1F33;
+  cursor: pointer;
+  transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
   font-family: var(--font-heading);
   font-size: 0.85rem;
   font-weight: 800;
@@ -132,9 +134,11 @@
 
 .navbar__cta:hover,
 .navbar__cta:focus-visible {
-  background-color: var(--yellow-hover);
+  background-color: #10263D;
+  color: #F7941D;
+  text-decoration: none;
   transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(255, 201, 40, 0.38);
+  box-shadow: 0 6px 20px rgba(16, 38, 61, 0.35);
 }
 
 .navbar__toggle {
@@ -216,7 +220,9 @@
   margin-top: 8px;
   padding: 13px 20px;
   background-color: var(--yellow);
-  color: var(--navy);
+  color: #0B1F33;
+  cursor: pointer;
+  transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
   font-family: var(--font-heading);
   font-size: 0.9rem;
   font-weight: 800;

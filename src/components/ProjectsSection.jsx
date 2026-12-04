@@ -11,7 +11,7 @@ export default function ProjectsSection() {
           <p className="section__subtitle">
             Reliable heavy mining machinery and supporting equipment play an
             essential role in delivering efficient operations across challenging
-            South African site conditions.
+            West African site conditions.
           </p>
         </div>
       </div>

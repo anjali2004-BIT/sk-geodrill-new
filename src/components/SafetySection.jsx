@@ -57,7 +57,7 @@ export default function SafetySection() {
               <p className="safety__panel-text">
                 We empower every operator and site supervisor with the authority
                 to pause work if conditions are unsafe. Continuous training,
-                transparent incident reporting, and alignment with South African
+                transparent incident reporting, and alignment with West African
                 mining safety frameworks ensure disciplined execution on every
                 shift.
               </p>

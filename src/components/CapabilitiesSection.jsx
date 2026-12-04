@@ -41,7 +41,7 @@ const CAPABILITIES = [
     num: '03',
     title: 'Rapid Fleet Mobilization',
     description:
-      'Self-sufficient field teams and heavy machinery units ready for deployment across South Africa.',
+      'Self-sufficient field teams and heavy machinery units ready for deployment across West Africa.',
     image: miningSupportImg,
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -80,11 +80,6 @@ export default function CapabilitiesSection() {
               Operational Precision Across{' '}
               <span className="cap-title-highlight">Every Mining Phase</span>
             </h2>
-            <p className="section__subtitle">
-              Our operational model pairs experienced operators with disciplined
-              engineering oversight to deliver consistent mining results.
-            </p>
-
             <div className="cap-mini-values">
               {MINI_VALUES.map((val) => (
                 <span key={val} className="cap-mini-values__item">

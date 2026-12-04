@@ -2,72 +2,72 @@ import { useState } from 'react';
 import coverageMapBg from '../assets/coverage-map-bg.jpg';
 import coverageRigBg from '../assets/coverage-rig-bg.jpg';
 
-const PROVINCES = [
+const COUNTRIES = [
   {
-    id: 'gauteng',
-    name: 'Gauteng',
+    id: 'ghana',
+    name: 'Ghana',
     description:
       'Regional drilling service availability and project support information. Contact our team to discuss your requirements.',
   },
   {
-    id: 'limpopo',
-    name: 'Limpopo',
+    id: 'mali',
+    name: 'Mali',
     description:
-      'Regional drilling service availability and project support information for Limpopo. Contact our team to discuss your requirements.',
+      'Regional drilling service availability and project support information for Mali. Contact our team to discuss your requirements.',
   },
   {
-    id: 'mpumalanga',
-    name: 'Mpumalanga',
+    id: 'burkina-faso',
+    name: 'Burkina Faso',
     description:
-      'Regional drilling service availability and project support information for Mpumalanga. Contact our team to discuss your requirements.',
+      'Regional drilling service availability and project support information for Burkina Faso. Contact our team to discuss your requirements.',
   },
   {
-    id: 'north-west',
-    name: 'North West',
+    id: 'cote-divoire',
+    name: "Côte d'Ivoire",
     description:
-      'Regional drilling service availability and project support information for North West. Contact our team to discuss your requirements.',
+      "Regional drilling service availability and project support information for Côte d'Ivoire. Contact our team to discuss your requirements.",
   },
   {
-    id: 'northern-cape',
-    name: 'Northern Cape',
+    id: 'guinea',
+    name: 'Guinea',
     description:
-      'Regional drilling service availability and project support information for Northern Cape. Contact our team to discuss your requirements.',
+      'Regional drilling service availability and project support information for Guinea. Contact our team to discuss your requirements.',
   },
   {
-    id: 'kwazulu-natal',
-    name: 'KwaZulu-Natal',
+    id: 'senegal',
+    name: 'Senegal',
     description:
-      'Regional drilling service availability and project support information for KwaZulu-Natal. Contact our team to discuss your requirements.',
+      'Regional drilling service availability and project support information for Senegal. Contact our team to discuss your requirements.',
   },
   {
-    id: 'free-state',
-    name: 'Free State',
+    id: 'nigeria',
+    name: 'Nigeria',
     description:
-      'Regional drilling service availability and project support information for Free State. Contact our team to discuss your requirements.',
+      'Regional drilling service availability and project support information for Nigeria. Contact our team to discuss your requirements.',
   },
   {
-    id: 'western-cape',
-    name: 'Western Cape',
+    id: 'mauritania',
+    name: 'Mauritania',
     description:
-      'Regional drilling service availability and project support information for Western Cape. Contact our team to discuss your requirements.',
+      'Regional drilling service availability and project support information for Mauritania. Contact our team to discuss your requirements.',
   },
   {
-    id: 'eastern-cape',
-    name: 'Eastern Cape',
+    id: 'niger',
+    name: 'Niger',
     description:
-      'Regional drilling service availability and project support information for Eastern Cape. Contact our team to discuss your requirements.',
+      'Regional drilling service availability and project support information for Niger. Contact our team to discuss your requirements.',
   },
 ];
 
 export default function CoverageSection() {
-  const [selectedId, setSelectedId] = useState('gauteng');
+  const [selectedId, setSelectedId] = useState('ghana');
 
-  const activeProvince =
-    PROVINCES.find((p) => p.id === selectedId) || PROVINCES[0];
+  const activeCountry =
+    COUNTRIES.find((c) => c.id === selectedId) || COUNTRIES[0];
 
   return (
     <section id="coverage" className="section coverage-section">
-      {/* Subtle background South Africa / Africa map silhouette */}
+      {/* Subtle background West Africa / Africa map silhouette */}
       <img
         src={coverageMapBg}
         alt=""
@@ -94,36 +94,33 @@ export default function CoverageSection() {
 
       <div className="section__container coverage-section__container">
         <div className="coverage-section__header">
-          <div className="coverage-section__eyebrow">
-            <span className="coverage-section__label">SOUTH AFRICA COVERAGE</span>
-            <span className="coverage-section__line" aria-hidden="true" />
+          <div className="services-showcase__eyebrow">
+            <span className="services-showcase__line" aria-hidden="true" />
+            <span>WEST AFRICA COVERAGE</span>
+            <span className="services-showcase__line" aria-hidden="true" />
           </div>
           <h2 className="coverage-section__title">
             Interactive Drilling Coverage Map
           </h2>
-          <p className="coverage-section__description">
-            Select a South African province to explore our drilling service
-            coverage and regional project support.
-          </p>
         </div>
 
         <div className="coverage-layout">
           <div
             className="coverage-provinces"
             role="group"
-            aria-label="South African Provinces"
+            aria-label="West African Countries"
           >
-            {PROVINCES.map((province) => {
-              const isActive = province.id === activeProvince.id;
+            {COUNTRIES.map((country) => {
+              const isActive = country.id === activeCountry.id;
               return (
                 <button
-                  key={province.id}
+                  key={country.id}
                   type="button"
                   className={`coverage-province-card ${
                     isActive ? 'is-active' : ''
                   }`}
                   aria-pressed={isActive}
-                  onClick={() => setSelectedId(province.id)}
+                  onClick={() => setSelectedId(country.id)}
                 >
                   <span className="coverage-province-card__pin" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="currentColor">
@@ -131,7 +128,7 @@ export default function CoverageSection() {
                     </svg>
                   </span>
                   <span className="coverage-province-card__divider" aria-hidden="true" />
-                  <span className="coverage-province-card__name">{province.name}</span>
+                  <span className="coverage-province-card__name">{country.name}</span>
                 </button>
               );
             })}
@@ -146,7 +143,7 @@ export default function CoverageSection() {
               <span className="coverage-panel__label">SELECTED REGION</span>
               <span className="coverage-panel__line" aria-hidden="true" />
             </div>
-            <h3 className="coverage-panel__title">{activeProvince.name}</h3>
+            <h3 className="coverage-panel__title">{activeCountry.name}</h3>
             <div className="coverage-panel__desc-row">
               <span className="coverage-panel__pin" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="currentColor">
@@ -154,7 +151,7 @@ export default function CoverageSection() {
                 </svg>
               </span>
               <p className="coverage-panel__description">
-                {activeProvince.description}
+                {activeCountry.description}
               </p>
             </div>
 
