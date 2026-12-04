@@ -156,16 +156,8 @@
 }
 
 .site-footer__bottom p:last-child {
-  background-color: var(--yellow);
-  color: var(--navy);
-  padding: 6px 18px;
-  border-radius: 4px;
+  padding: 6px 0;
   font-weight: 600;
-}
-
-.site-footer__bottom p:last-child .site-footer__link,
-.site-footer__bottom p:last-child strong {
-  color: var(--navy);
 }
 
 @media (max-width: 1024px) {
@@ -188,4 +180,18 @@
     flex-direction: column;
     text-align: center;
   }
+}
+
+
+.site-footer__contact-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.site-footer__contact-icon {
+  width: 15px;
+  height: 15px;
+  color: var(--yellow);
+  flex-shrink: 0;
 }

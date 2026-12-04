@@ -6,9 +6,9 @@ import miningProcessingImg from '../assets/mining-processing.jpg';
 const PROCESS_STEPS = [
   {
     step: '01',
-    title: 'Site Planning & Survey',
+    title: 'PROJECT ASSESSMENT',
     description:
-      'Evaluating geological formations, pit geometry, and haulage routes to structure safe mining operations.',
+      'Understanding project objectives, site conditions and drilling requirements.',
     image: aboutMiningImg,
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
@@ -22,9 +22,9 @@ const PROCESS_STEPS = [
   },
   {
     step: '02',
-    title: 'Fleet Mobilization & Prep',
+    title: 'PLANNING & MOBILISATION',
     description:
-      'Deploying excavators, drill rigs (blasthole drilling), and site-support units with full pre-shift safety inspections.',
+      'Identifying suitable equipment and preparing for project execution.',
     image: miningSupportImg,
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
@@ -37,9 +37,9 @@ const PROCESS_STEPS = [
   },
   {
     step: '03',
-    title: 'Mineral Extraction & Haulage',
+    title: 'DRILLING OPERATIONS',
     description:
-      'Controlled overburden stripping, ore extraction, and haulage to designated stockpiles or processing plants.',
+      'Executing the selected drilling method according to project requirements.',
     image: miningHaulImg,
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
@@ -52,9 +52,9 @@ const PROCESS_STEPS = [
   },
   {
     step: '04',
-    title: 'Processing & Rehabilitation',
+    title: 'PROJECT COMPLETION',
     description:
-      'Material crushing, screening support, and progressive site rehabilitation aligned with environmental standards.',
+      'Coordinating project completion and communicating relevant drilling outcomes.',
     image: miningProcessingImg,
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
@@ -109,19 +109,20 @@ export default function DrillingProcessSection() {
         <div className="services-showcase__header">
           <div className="services-showcase__eyebrow">
             <span className="services-showcase__line" aria-hidden="true" />
-            <span>OUR MINING PROCESS</span>
+            <span>OUR DRILLING PROCESS</span>
             <span className="services-showcase__line" aria-hidden="true" />
           </div>
           <h2 className="process-showcase__title">
             Step-by-Step{' '}
             <span className="process-showcase__title-highlight">
-              Mining Operations
+              Drilling Project
             </span>{' '}
             Execution
           </h2>
           <p className="services-showcase__subtitle">
-            A structured, safety-first workflow from initial site planning
-            through to mineral extraction and rehabilitation.
+            A structured approach to drilling projects, from initial site
+            assessment and equipment mobilisation to drilling operations and
+            project completion.
           </p>
         </div>
 

@@ -37,25 +37,6 @@ export default function Navbar() {
           onClick={(e) => handleLinkClick(e, '#hero')}
           aria-label="SK GeoDrill Home"
         >
-          <span className="navbar__logo-mark" aria-hidden="true">
-            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect width="36" height="36" rx="6" fill="#174A78" />
-              <path
-                d="M18 6L24 14H12L18 6Z"
-                fill="#FFC928"
-              />
-              <path
-                d="M16 14H20V25L18 30L16 25V14Z"
-                fill="#FFFFFF"
-              />
-              <path
-                d="M11 21H25"
-                stroke="#FFC928"
-                strokeWidth="2.2"
-                strokeLinecap="round"
-              />
-            </svg>
-          </span>
           <span className="navbar__brand-text">
             <span className="navbar__brand-sk">SK</span>{' '}
             <span className="navbar__brand-geo">GEODRILL</span>

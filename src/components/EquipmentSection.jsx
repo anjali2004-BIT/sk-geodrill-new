@@ -112,26 +112,47 @@ export default function EquipmentSection() {
   };
 
   return (
-    <section id="equipment" className="section services-showcase">
+    <section id="equipment" className="section equipment-overview">
       <div className="section__container">
-        <div className="services-showcase__header">
-          <div className="services-showcase__eyebrow">
-            <span className="services-showcase__line" aria-hidden="true" />
-            <span>MINING EQUIPMENT &amp; HEAVY MACHINERY</span>
-            <span className="services-showcase__line" aria-hidden="true" />
-          </div>
-          <h2 className="services-showcase__title">
-            Our Modern{' '}
-            <span className="services-showcase__title-yellow">
-              Mining Fleet
-            </span>
+        <div className="equipment-overview__header">
+          <span className="equipment-overview__label">
+            EQUIPMENT &amp; FLEET OVERVIEW
+          </span>
+          <h2 className="equipment-overview__title">
+            DRILLING EQUIPMENT &amp; HEAVY MACHINERY
           </h2>
-          <p className="services-showcase__subtitle">
-            Reliable heavy mining machinery and supporting equipment play an
-            essential role in delivering efficient operations across challenging
-            South African site conditions.
+          <p className="equipment-overview__description">
+            Explore our drilling equipment capabilities and flexible fleet
+            resources, supporting borehole drilling, underground operations and
+            mineral exploration projects across South Africa.
           </p>
-          <span className="services-showcase__underline" aria-hidden="true" />
+        </div>
+
+        <div className="equipment-stats">
+          <div className="equipment-stats__item">
+            <span className="equipment-stats__value">04</span>
+            <span className="equipment-stats__label">
+              Core Drilling Services
+            </span>
+          </div>
+          <div className="equipment-stats__item">
+            <span className="equipment-stats__value">02</span>
+            <span className="equipment-stats__label">
+              Equipment Sourcing Options
+            </span>
+          </div>
+          <div className="equipment-stats__item">
+            <span className="equipment-stats__value">
+              SURFACE &amp; UNDERGROUND
+            </span>
+            <span className="equipment-stats__label">
+              Drilling Capabilities
+            </span>
+          </div>
+          <div className="equipment-stats__item">
+            <span className="equipment-stats__value">SOUTH AFRICA</span>
+            <span className="equipment-stats__label">Operating Market</span>
+          </div>
         </div>
 
         <div className="grid grid--3">
