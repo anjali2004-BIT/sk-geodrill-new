@@ -1,8 +1,8 @@
 const PROJECT_STATS = [
-  { value: '09', label: 'South African Provinces' },
-  { value: '04', label: 'Core Drilling Services' },
-  { value: '02', label: 'Equipment Sourcing Options' },
-  { value: 'SA', label: 'South African Operating Market' },
+  { value: '9', label: 'South African Provinces Served' },
+  { value: '24/7', label: 'Operational & Fleet Support' },
+  { value: '100%', label: 'Safety-First Field Compliance' },
+  { value: '6+', label: 'Specialized Drilling Methods' },
 ];
 
 export default function ProjectScopesSection() {
