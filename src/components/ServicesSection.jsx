@@ -1,5 +1,5 @@
-import aboutMiningImg from '../assets/about-mining.jpg';
-import miningHaulImg from '../assets/mining-haul.jpg';
+import openPitMiningImg from '../assets/open-pit-mining.jpg';
+import mineralExtractionImg from '../assets/mineral-extraction.jpg';
 import boreholeDrillingImg from '../assets/borehole-drilling.jpg';
 import horizontalDrillingImg from '../assets/horizontal-drilling.jpg';
 import reverseCirculationDrillingImg from '../assets/reverse-circulation-drilling.jpg';
@@ -10,7 +10,7 @@ const SERVICES = [
     title: 'Open-Pit Mining Operations',
     description:
       'Structured open-pit excavation, bench development, and bulk earthmoving tailored to West African mining sites.',
-    image: aboutMiningImg,
+    image: openPitMiningImg,
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M3 20h18" />
@@ -22,7 +22,7 @@ const SERVICES = [
     title: 'Mineral Extraction',
     description:
       'Safe, high-efficiency ore extraction and overburden removal utilizing heavy-duty mining fleets.',
-    image: miningHaulImg,
+    image: mineralExtractionImg,
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M6 3h12l4 6-10 12L2 9l4-6z" />
