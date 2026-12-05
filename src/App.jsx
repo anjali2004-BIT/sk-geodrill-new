@@ -3,7 +3,7 @@ import Hero from './components/Hero';
 import './components/Sections.css';
 import AboutSection from './components/AboutSection';
 import ServicesSection from './components/ServicesSection';
-import IndustriesSection from './components/IndustriesSection';
+import DrillingProcessSection from './components/DrillingProcessSection';
 import CapabilitiesSection from './components/CapabilitiesSection';
 import ProjectScopesSection from './components/ProjectScopesSection';
 import CoverageSection from './components/CoverageSection';
@@ -20,7 +20,7 @@ function App() {
         <AboutSection />
         <ServicesSection />
         <ProjectScopesSection />
-        <IndustriesSection />
+        <DrillingProcessSection />
         <CapabilitiesSection />
         <CoverageSection />
         <ContactSection />

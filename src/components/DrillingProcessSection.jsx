@@ -1,6 +1,6 @@
 import aboutMiningImg from '../assets/about-mining.jpg';
-import miningSupportImg from '../assets/mining-support.jpg';
-import miningHaulImg from '../assets/mining-haul.jpg';
+import planningMobilisationImg from '../assets/planning-mobilisation.jpg';
+import drillingOperationsImg from '../assets/drilling-operations.jpg';
 import miningProcessingImg from '../assets/mining-processing.jpg';
 
 const PROCESS_STEPS = [
@@ -25,7 +25,7 @@ const PROCESS_STEPS = [
     title: 'PLANNING & MOBILISATION',
     description:
       'Identifying suitable equipment and preparing for project execution.',
-    image: miningSupportImg,
+    image: planningMobilisationImg,
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
         <path d="M12 2v14" />
@@ -40,7 +40,7 @@ const PROCESS_STEPS = [
     title: 'DRILLING OPERATIONS',
     description:
       'Executing the selected drilling method according to project requirements.',
-    image: miningHaulImg,
+    image: drillingOperationsImg,
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
         <path d="M3 17h18v2H3z" />
